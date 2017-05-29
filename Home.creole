@@ -17,7 +17,7 @@ http://www.embedded.com/electronics-blogs/embedded-round-table/4419407/The-ring-
 Harjoitustehtävät
 1. Luo tietovarasto (receive_buffer) 
 
-_unsigned char recive_buffer[MAX_BUFFER];_
+unsigned char recive_buffer[MAX_BUFFER];
 
 ja sen käsittelyyn Struct:
 
