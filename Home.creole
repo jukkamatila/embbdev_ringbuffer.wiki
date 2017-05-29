@@ -17,7 +17,7 @@ http://www.embedded.com/electronics-blogs/embedded-round-table/4419407/The-ring-
 Harjoitustehtävät
 1. Luo tietovarasto (receive_buffer) 
 
-unsigned char recive_buffer[MAX_BUFFER];
+_unsigned char recive_buffer[MAX_BUFFER];_
 
 ja sen käsittelyyn Struct:
 
@@ -74,6 +74,7 @@ jolla tulostetaan puskurissa olevat tiedot ottamatta tietoja pois puskurista (si
 funktio palauttaa
 puskurissa olevien merkkien lukumäärän
 -1 virhetilanteessa
+
 6. Laajenna funktioita aloittamaan puskuri alusta, kun pointteri päätuu taulukon loppuun
 
 7. Kirjoita funktiot, joilla voidaan lisätä/lukea useampi merkki kerrallaan puskuriin
@@ -83,6 +84,7 @@ int add_string_to_buffer(struct buffer_type *b, unsigned char *s, int *err);
 add palauttaa
 lisättyjen merkkien määrän
 -1 jos puskuriin ei voida kirjittaa kaikkea, tässä tapauksessa puskurin sisältö jätetään muuttamatta
+
 int  get_string_from_buffer(struct buffer_type *b, unsigned char *dest, int len, int *err);
 
 get_string_from buffer:lle annetaan puskurista luettavien merkkien lukumäärä 
